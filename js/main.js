@@ -43,5 +43,5 @@ gtBtn.addEventListener("click", (evt) => {
 });
 
 motoBtn.addEventListener("click", (evt) => {
-  window.location.replace("https://food-delivery-about-muslim.netlify.app/");
+  window.location.replace("https://moto-muslim.netlify.app/");
 });
